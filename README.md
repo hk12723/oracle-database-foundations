@@ -1,7 +1,7 @@
 # Oracle Database Credentials
 
 **Student** · Khushvaqtsho Hukumatshoev  
-**Course** · COM‑424.1 Databases, American University of Central Asia
+**Course** · COM‑213 Databases, American University of Central Asia
 
 This file records my Oracle certification and learning badges as supporting evidence for the Databases course.
 
