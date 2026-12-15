@@ -1,29 +1,42 @@
-# Oracle Database Credentials
+# Oracle Learning Evidence
 
-**Student** · Khushvaqtsho Hukumatshoev  
-**Course** · COM‑213 Databases, American University of Central Asia
+**Student:** Khushvaqtsho Hukumatshoev
+**Course:** COM-213 Databases, American University of Central Asia
+**Last updated:** 15 December 2026
 
-This file records my Oracle certification and learning badges as supporting evidence for the Databases course.
+This repository records the Oracle certification and Oracle University courses I completed as the self-learning requirement for the Databases course (at least 19 hours).
 
-| Credential | Type | Earned | Expires | Proof |
-| --- | --- | --- | --- | --- |
-| Oracle AI Database Certified Foundations Associate | Certification | 21 Oct 2026 | 21 Oct 2028 |(https://github.com/hk12723/it-helpdesk-database/blob/49c93a37f861b2734e534d9c29812d2580cf9f20/Oracle%20Academy/Oracle%20AI%20Database%20Certified%20Foundations%20Associate%20(1).pdf) |
-| Oracle Database Explorer | Learning badge | 19 Nov 2026 | | Oracle achievements screenshot |
-| Oracle SQL Explorer | Learning badge | 19 Nov 2026 | | Oracle achievements screenshot |
+## Certification
 
-## Evidence
+| Credential | Issued | Valid until | Proof |
+| --- | --- | --- | --- |
+| Oracle AI Database Certified Foundations Associate | 21 Oct 2026 | 21 Oct 2028 | [Certificate PDF](evidence/oracle-ai-database-foundations-associate-certificate.pdf) · [Oracle verification](https://catalog-education.oracle.com/ords/certview/sharebadge?id=3E6610DB05CB75A4F51D6B05E6D3BB454BB4BB2F2FA9CC342D9F04E84F9D1509) |
 
-The Oracle achievements screenshot submitted with this record shows all three credential names and their earned dates. It also shows the certification’s expiry date. The certification’s individual verification link can be added using the share icon on its Oracle credential card.
+## Learning badges
 
-## Training hours
+| Badge | Earned |
+| --- | --- |
+| Oracle Database Explorer | 19 Nov 2026 |
+| Oracle SQL Explorer | 19 Nov 2026 |
 
-| Completed learning path | Oracle-listed duration |
-| --- | ---: |
-| Oracle Database Explorer | 1 hour 47 minutes |
-| Oracle SQL Explorer | 1 hour 27 minutes |
-| **Total** | **3 hours 14 minutes** |
+## Completed training (100%)
 
-The total reflects Oracle’s published learning-path durations. The badges document completion. The separate certification is excluded from the training total.
+Durations are Oracle's listed durations, taken from my Oracle University learning history ([evidence](evidence/oracle-learning-history-2026-12-15.pdf)). Each item is counted once: where a learning path and a course inside it are both listed, only one is counted.
 
-[Oracle Training and Certification duration listings](https://learn.oracle.com/ols/home/nan-mudalvan/132718)
+| # | Completed learning | Type | Last accessed | Oracle-listed duration |
+| ---: | --- | --- | --- | ---: |
+| 1 | Become an Oracle AI Database Foundations Associate | Learning path | 21 Oct 2026 | 5 h 00 min |
+| 2 | Oracle Database Explorer | Learning path | 19 Nov 2026 | 1 h 47 min |
+| 3 | Oracle SQL Explorer | Learning path | 3 Dec 2026 | 1 h 27 min |
+| 4 | Oracle APEX: Foundations | Learning path | 3 Dec 2026 | 3 h 43 min |
+| | **Subtotal: database courses** | | | **11 h 57 min** |
+| 5 | Oracle Agentic AI Foundations | Course | 7 Dec 2026 | 6 h 28 min |
+| 6 | Oracle Cloud Infrastructure Foundations | Course | 8 Dec 2026 | 5 h 03 min |
+| | **Total completed** | | | **23 h 28 min** |
 
+Not counted: unfinished learning paths (for example, Become an OCI Foundations Associate at 83%), the hands-on labs inside them, and practice exams.
+
+## Evidence files
+
+- `evidence/oracle-ai-database-foundations-associate-certificate.pdf`: the certification, with its verification link.
+- `evidence/oracle-learning-history-2026-12-15.pdf`: Oracle University "Progress & History" export showing every course, its duration, and its progress.
